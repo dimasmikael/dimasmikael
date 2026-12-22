@@ -1,18 +1,18 @@
-<h1 align="center">Olá! Eu sou o Dimas Mikael 👋</h1>
+# Olá! Eu sou o Dimas Mikael 👋
 
-<p align="center">
-  📱 Mobile Developer · 🔐 Information Security Enthusiast · ☁️ Cloud & DevSecOps learner
-</p>
+Desenvolvedor Flutter · Segurança da Informação · Cloud & DevSecOps
 
-<p align="center">
-  Desenvolvedor Flutter com foco em SaaS, apps multi-tenant e arquitetura limpa.<br>
-  Atualmente construindo o <strong>FitLab</strong> — plataforma para gestão de personal trainers.<br>
-  Apaixonado por DevSecOps, cloud e produtos que resolvem problemas reais.
-</p>
+- 📱 ~4 anos com Flutter/Dart, com experiência em produção
+- 🛡️ Analista de Sistemas na Força Aérea Brasileira desde 2025 (governança de TI e cibersegurança)
+- 🎓 Ciência da Computação (UNIP) · Pós em Segurança da Informação (Senac-SP)
+- 🔐 Certificações em Ethical Hacking e Computação Forense
 
----
+## 🚀 Em destaque
 
-### 🛠️ Tech Stack
+- [FitLab](https://github.com/dimasmikael/fitlab): SaaS multi-tenant para personal trainers (Flutter, Vue.js, Firebase)
+- [Bilheteria Panucci](https://github.com/dimasmikael/3033-bloc-com-cubit): BLoC/Cubit com CI (projeto de curso da Alura)
+
+## 🛠️ Stack
 
 <div align="center">
   <img alt="Flutter" height="30" width="40" src="https://github.com/dimasmikael/dimasmikael/blob/main/assets/flutter-original.svg">
@@ -26,23 +26,8 @@
   <img alt="VS Code" height="30" width="40" src="https://github.com/dimasmikael/dimasmikael/blob/main/assets/vscode-original.svg">
 </div>
 
----
+Também: Python e PowerShell
 
-### 📊 GitHub Stats
+## 📬 Contato
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dimasmikael&theme=dark&hide_border=false" alt="streak"/>
-</div>
-
----
-
-### 📬 Contato
-
-<div align="center">
-  <a href="mailto:dimasmikael.souza@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/dimas-m-1834aba0/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</div>
+[LinkedIn](https://www.linkedin.com/in/dimasmikaelsouza) · [dimasmikael.souza@gmail.com](mailto:dimasmikael.souza@gmail.com)
