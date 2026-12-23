@@ -9,24 +9,28 @@ Desenvolvedor Flutter · Segurança da Informação · Cloud & DevSecOps
 
 ## 🚀 Em destaque
 
-- [FitLab](https://github.com/dimasmikael/fitlab): SaaS multi-tenant para personal trainers (Flutter, Vue.js, Firebase)
-- [Bilheteria Panucci](https://github.com/dimasmikael/3033-bloc-com-cubit): BLoC/Cubit com CI (projeto de curso da Alura)
+- [**FitLab**](https://github.com/dimasmikael/fitlab): personal trainers gerenciam treino, aluno e assinatura num só lugar. Flutter, Vue.js e Firebase. Plataforma multi-tenant, com painel em produção e app em teste.
+- [**Bilheteria Panucci**](https://github.com/dimasmikael/3033-bloc-com-cubit): estado previsível numa bilheteria de cinema (projeto de curso da Alura). Flutter, Cubit e GitHub Actions. CI e pipeline de segurança verdes.
+- [**ios_sim_demo**](https://github.com/dimasmikael/ios_sim_demo): testar iOS sem um Mac. Flutter e GitHub Actions. Build do iOS Simulator gerado a partir do Windows.
+
+## 🔒 DevSecOps
+
+- **CI/CD:** análise e testes a cada push e pull request ([workflow](https://github.com/dimasmikael/3033-bloc-com-cubit/actions/workflows/ci.yml))
+- **Segurança no pipeline:** SBOM do app e análise dos próprios workflows ([execuções](https://github.com/dimasmikael/3033-bloc-com-cubit/actions/workflows/seguranca.yml))
+- **Segredos:** varredura do histórico inteiro com gitleaks ([configuração](https://github.com/dimasmikael/3033-bloc-com-cubit/blob/main/.github/workflows/seguranca.yml))
+- **Dependências:** OSV-Scanner e atualizações por Dependabot ([configuração](https://github.com/dimasmikael/3033-bloc-com-cubit/blob/main/.github/dependabot.yml))
+- **Release com aprovação:** desenhada no FitLab, com aprovação manual e build assinado; preparada, ainda não executada ([detalhes](https://github.com/dimasmikael/fitlab#devsecops-e-cicd))
 
 ## 🛠️ Stack
 
-<div align="center">
-  <img alt="Flutter" height="30" width="40" src="https://github.com/dimasmikael/dimasmikael/blob/main/assets/flutter-original.svg">
-  <img alt="Dart" height="30" width="40" src="https://github.com/dimasmikael/dimasmikael/blob/main/assets/dart-original.svg">
-  <img alt="Firebase" height="30" width="40" src="https://github.com/dimasmikael/dimasmikael/blob/main/assets/firebase-plain.svg">
-  <img alt="PostgreSQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  <img alt="NestJS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg">
-  <img alt="Vue.js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg">
-  <img alt="Azure DevOps" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg">
-  <img alt="Android Studio" height="30" width="40" src="https://github.com/dimasmikael/dimasmikael/blob/main/assets/androidstudio-original.svg">
-  <img alt="VS Code" height="30" width="40" src="https://github.com/dimasmikael/dimasmikael/blob/main/assets/vscode-original.svg">
-</div>
+| Grupo | Ferramentas |
+|---|---|
+| Mobile | <img alt="Flutter" title="Flutter" height="36" width="36" src="assets/flutter-original.svg"> <img alt="Dart" title="Dart" height="36" width="36" src="assets/dart-original.svg"> <img alt="Android Studio" title="Android Studio" height="36" width="36" src="assets/androidstudio-original.svg"> |
+| Web/Backend | <img alt="Vue.js" title="Vue.js" height="36" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"> <img alt="NestJS" title="NestJS" height="36" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"> <img alt="PostgreSQL" title="PostgreSQL" height="36" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"> <img alt="Python" title="Python" height="36" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> |
+| Cloud | <img alt="Firebase" title="Firebase" height="36" width="36" src="assets/firebase-plain.svg"> <img alt="Azure DevOps" title="Azure DevOps" height="36" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg"> |
+| DevSecOps | <img alt="GitHub Actions" title="GitHub Actions" height="36" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg"> gitleaks · OSV-Scanner · CodeQL · CycloneDX · Dependabot |
 
-Também: Python e PowerShell
+Também: PowerShell e VS Code
 
 ## 📬 Contato
 
