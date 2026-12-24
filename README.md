@@ -10,7 +10,7 @@ Desenvolvedor Flutter · Segurança da Informação · Cloud & DevSecOps
 ## 🚀 Em destaque
 
 - [**FitLab**](https://github.com/dimasmikael/fitlab): personal trainers gerenciam treino, aluno e assinatura num só lugar. Flutter, Vue.js e Firebase. Plataforma multi-tenant, com painel em produção e app em teste.
-- [**QR Light**](https://github.com/dimasmikael/qr-light-site): leitor e gerador de QR Code com Pix e alerta de links suspeitos. Flutter, testes automatizados e GitHub Actions. Em preparação para o teste fechado na Google Play.
+- [**QR Light**](https://github.com/dimasmikael/qr-light-site): leitor e gerador de QR Code com Pix e alerta de links suspeitos. Flutter, testes automatizados e GitHub Actions. Em teste fechado na Google Play.
 - [**Bilheteria Panucci**](https://github.com/dimasmikael/3033-bloc-com-cubit): estado previsível numa bilheteria de cinema (projeto de curso da Alura). Flutter, Cubit e GitHub Actions. CI e pipeline de segurança verdes.
 - [**ios_sim_demo**](https://github.com/dimasmikael/ios_sim_demo): testar iOS sem um Mac. Flutter e GitHub Actions. Build do iOS Simulator gerado a partir do Windows.
 
