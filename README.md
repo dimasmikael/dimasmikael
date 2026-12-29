@@ -1,26 +1,22 @@
 # Olá! Eu sou o Dimas Mikael 👋
 
-Desenvolvedor Flutter · Segurança da Informação · Cloud & DevSecOps
+Desenvolvedor Flutter · Mobile · Full Stack (NestJS e Vue.js)
 
 - 📱 ~4 anos com Flutter/Dart, com experiência em produção
 - 🛡️ Analista de Sistemas na Força Aérea Brasileira desde 2025 (governança de TI e cibersegurança)
 - 🎓 Ciência da Computação (UNIP) · Pós em Segurança da Informação (Senac-SP)
-- 🔐 Certificações em Ethical Hacking e Computação Forense
 
 ## 🚀 Em destaque
 
 - [**FitLab**](https://github.com/dimasmikael/fitlab): personal trainers gerenciam treino, aluno e assinatura num só lugar. Flutter, Vue.js e Firebase. Plataforma multi-tenant, com painel em produção e app em teste.
+- [**Tarefas**](https://github.com/dimasmikael/tarefas_app): lista de tarefas offline com Clean Architecture. Flutter, Cubit, Isar, testes automatizados e GitHub Actions. Código aberto, com as decisões de projeto explicadas.
 - [**QR Light**](https://github.com/dimasmikael/qr-light-site): leitor e gerador de QR Code com Pix e alerta de links suspeitos. Flutter, testes automatizados e GitHub Actions. Em teste fechado na Google Play.
 - [**Bilheteria Panucci**](https://github.com/dimasmikael/3033-bloc-com-cubit): estado previsível numa bilheteria de cinema (projeto de curso da Alura). Flutter, Cubit e GitHub Actions. CI e pipeline de segurança verdes.
 - [**ios_sim_demo**](https://github.com/dimasmikael/ios_sim_demo): testar iOS sem um Mac. Flutter e GitHub Actions. Build do iOS Simulator gerado a partir do Windows.
 
-## 🔒 DevSecOps
+## 🔒 Qualidade e segurança
 
-- **CI/CD:** análise e testes a cada push e pull request ([workflow](https://github.com/dimasmikael/3033-bloc-com-cubit/actions/workflows/ci.yml))
-- **Segurança no pipeline:** SBOM do app e análise dos próprios workflows ([execuções](https://github.com/dimasmikael/3033-bloc-com-cubit/actions/workflows/seguranca.yml))
-- **Segredos:** varredura do histórico inteiro com gitleaks ([configuração](https://github.com/dimasmikael/3033-bloc-com-cubit/blob/main/.github/workflows/seguranca.yml))
-- **Dependências:** OSV-Scanner e atualizações por Dependabot ([configuração](https://github.com/dimasmikael/3033-bloc-com-cubit/blob/main/.github/dependabot.yml))
-- **Release com aprovação:** desenhada no FitLab, com aprovação manual e build assinado; preparada, ainda não executada ([detalhes](https://github.com/dimasmikael/fitlab#devsecops-e-cicd))
+Análise e testes a cada push e pull request ([workflow](https://github.com/dimasmikael/3033-bloc-com-cubit/actions/workflows/ci.yml)), com checagem de segredos, dependências e SBOM no pipeline ([execuções](https://github.com/dimasmikael/3033-bloc-com-cubit/actions/workflows/seguranca.yml)).
 
 ## 🛠️ Stack
 
